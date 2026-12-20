@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/coursehub/__init__.py
+src/coursehub/cli.py
+src/coursehub.egg-info/PKG-INFO
+src/coursehub.egg-info/SOURCES.txt
+src/coursehub.egg-info/dependency_links.txt
+src/coursehub.egg-info/entry_points.txt
+src/coursehub.egg-info/requires.txt
+src/coursehub.egg-info/top_level.txt
